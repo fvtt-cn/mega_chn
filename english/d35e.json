@@ -1757,6 +1757,8 @@
   "D35E.MigrationLegacyConditionsTitle": "Legacy Condition Cleanup",
   "D35E.MigrationLegacyConditionsDescription": "Removes the retired invisibility condition flag from actors and world compendiums. The flag was replaced by the invisible condition and only showed up as an empty checkbox on the Buffs tab.",
   "D35E.MigrationBlindedBuffTitle": "Blinded Buff Search Penalty Cleanup",
+  "D35E.MigrationSrdLinksTitle": "Update SRD reference links",
+  "D35E.MigrationSrdLinksDescription": "Redirect links to the four retired SRD journals to their sections in the cross-linked SRD. Updates actors, items, unlinked tokens, journal pages and world compendiums.",
   "D35E.MigrationBlindedBuffDescription": "Removes the Search penalty that Blinded buffs still carry from before the blind condition applied it itself. Activating such a buff would otherwise apply the penalty twice.",
   "D35E.MigrationOK": "OK",
   "D35E.MigrationOptional": "Optional",
