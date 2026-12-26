@@ -852,6 +852,7 @@
   "D35E.Critical": "Critical",
   "D35E.CriticalConfirmation": "Critical Confirmation",
   "D35E.Damage": "Damage",
+  "D35E.MinimumDamage": "Minimum damage",
   "D35E.DamageCritical": "Critical Damage",
   "D35E.DamageRoll": "Damage Roll",
   "D35E.DamageType": "Damage Type",
